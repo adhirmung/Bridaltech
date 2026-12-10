@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Indian Wedding Portfolio | Bridaltech Photography Durban</title>
+<meta name="description" content="Real Indian wedding albums by Bridaltech Photography — Hindu, Tamil, Gujarati and Muslim weddings across Durban and KwaZulu-Natal, photographed by Adhir Mungroo.">
+<link rel="canonical" href="https://www.bridaltech.co.za/portfolio/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bridaltech Photography">
+<meta property="og:title" content="Indian Wedding Portfolio | Bridaltech Photography">
+<meta property="og:description" content="Every wedding begins with a story. Here are ours.">
+<meta property="og:url" content="https://www.bridaltech.co.za/portfolio/">
+<meta property="og:image" content="https://www.bridaltech.co.za/DSC_9895.jpg">
+<meta property="og:locale" content="en_ZA">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-X89YB1369M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-X89YB1369M');
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<script src="/albums.js"></script>
+<style>
+  :root {
+    --cream: #f5f0eb;
+    --warm-white: #faf8f5;
+    --charcoal: #1a1814;
+    --gold: #b8965a;
+    --warm-grey: #8a8279;
+    --divider: rgba(184,150,90,0.3);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--charcoal); color: var(--warm-white); font-family: 'Jost', sans-serif; font-weight: 300; overflow-x: hidden; }
+
+  /* ─── NAV ─── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 500;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 48px; height: 80px;
+    background: rgba(26,24,20,0.95); backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--divider); transition: height 0.4s;
+  }
+  .nav-logo { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 400; letter-spacing: 0.12em; color: white; text-decoration: none; }
+  .nav-logo span { color: var(--gold); }
+  .nav-links { display: flex; gap: 40px; list-style: none; }
+  .nav-links a { font-size: 11px; font-weight: 400; letter-spacing: 0.22em; text-transform: uppercase; color: var(--warm-grey); text-decoration: none; transition: color 0.3s; }
+  .nav-links a:hover, .nav-links a.active { color: var(--gold); }
+  .nav-cta { font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); text-decoration: none; border: 1px solid var(--gold); padding: 10px 22px; transition: all 0.3s; }
+  .nav-cta:hover { background: var(--gold); color: var(--charcoal); }
+
+  /* ─── PAGE HERO ─── */
+  .page-hero { padding: 180px 80px 80px; position: relative; overflow: hidden; }
+  .page-hero::before {
+    content: 'Portfolio';
+    position: absolute; top: 80px; right: -20px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(120px, 18vw, 220px); font-weight: 300;
+    color: rgba(255,255,255,0.03); letter-spacing: -0.02em; line-height: 1;
+    pointer-events: none; white-space: nowrap;
+  }
+  .page-hero-inner { max-width: 680px; position: relative; z-index: 1; }
+  .page-hero-eyebrow { font-size: 10px; letter-spacing: 0.4em; text-transform: uppercase; color: var(--gold); margin-bottom: 20px; display: block; }
+  .page-hero-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(44px, 6vw, 80px); font-weight: 300; line-height: 1.05; color: white; }
+  .page-hero-title em { font-style: italic; }
+  .page-hero-divider { width: 60px; height: 1px; background: var(--gold); margin: 28px 0; }
+  .page-hero-sub { font-size: 15px; color: var(--warm-grey); line-height: 1.8; max-width: 480px; }
+
+  /* ─── SECTION HEADINGS ─── */
+  .section-head { padding: 0 80px 32px; display: flex; align-items: baseline; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+  .section-head h2 { font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 300; color: white; }
+  .section-head h2 em { font-style: italic; color: var(--gold); }
+  .section-head .count { font-size: 11px; letter-spacing: 0.2em; color: var(--warm-grey); }
+  .section-head .count span { color: var(--gold); }
+
+  /* ─── ALBUM GRID ─── */
+  .album-grid { padding: 0 80px 100px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; }
+  .album-card { position: relative; overflow: hidden; aspect-ratio: 3/4; background: #111; display: block; text-decoration: none; }
+  .album-card img {
+    width: 100%; height: 100%; object-fit: cover; display: block;
+    transition: transform 0.8s cubic-bezier(0.25,0.46,0.45,0.94), filter 0.5s ease;
+    filter: brightness(0.88);
+  }
+  .album-card:hover img, .album-card:focus-visible img { transform: scale(1.06); filter: brightness(0.55); }
+  .album-card:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  .album-info {
+    position: absolute; bottom: 0; left: 0; right: 0;
+    padding: 48px 28px 24px;
+    background: linear-gradient(to top, rgba(26,24,20,0.92) 0%, transparent 100%);
+    transition: padding 0.4s ease;
+  }
+  .album-card:hover .album-info { padding-bottom: 32px; }
+  .album-category { font-size: 9px; letter-spacing: 0.35em; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; }
+  .album-title { font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 300; color: white; line-height: 1.2; margin-bottom: 4px; }
+  .album-meta { font-size: 11px; color: rgba(255,255,255,0.6); letter-spacing: 0.06em; min-height: 1em; }
+  .album-view-btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase;
+    color: white; border: 1px solid rgba(255,255,255,0.5);
+    padding: 10px 20px; margin-top: 14px;
+    opacity: 0; transform: translateY(8px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+  }
+  .album-card:hover .album-view-btn, .album-card:focus-visible .album-view-btn { opacity: 1; transform: translateY(0); }
+  .album-view-btn svg { width: 13px; height: 13px; fill: currentColor; }
+  .album-year {
+    position: absolute; top: 18px; right: 18px;
+    font-size: 10px; letter-spacing: 0.2em; color: rgba(255,255,255,0.7);
+    background: rgba(26,24,20,0.55); padding: 4px 10px; backdrop-filter: blur(4px);
+  }
+
+  /* ─── MOMENTS GALLERY (Cloudinary "portfolio" tag) ─── */
+  .moments { border-top: 1px solid var(--divider); padding-top: 90px; }
+  .moments-intro { padding: 0 80px 36px; color: var(--warm-grey); font-size: 14px; line-height: 1.8; max-width: 640px; }
+  .dyn-gallery { columns: 3; column-gap: 3px; padding: 0 80px 100px; }
+  .dyn-gallery .g-cell { break-inside: avoid; margin-bottom: 3px; overflow: hidden; background: #111; }
+  .dyn-gallery .g-cell img { width: 100%; display: block; filter: brightness(0.92); transition: transform 0.75s cubic-bezier(0.25,0.46,0.45,0.94), filter 0.4s ease; }
+  .dyn-gallery .g-cell:hover img { transform: scale(1.04); filter: brightness(1); }
+
+  /* ─── CTA STRIP ─── */
+  .portfolio-cta-strip { background: rgba(184,150,90,0.06); border-top: 1px solid var(--divider); padding: 80px; text-align: center; }
+  .portfolio-cta-strip h2 { font-family: 'Cormorant Garamond', serif; font-size: 42px; font-weight: 300; color: white; margin-bottom: 12px; }
+  .portfolio-cta-strip h2 em { font-style: italic; color: var(--gold); }
+  .portfolio-cta-strip p { color: var(--warm-grey); font-size: 14px; line-height: 1.8; margin: 0 auto 36px; max-width: 480px; }
+  .btn-gold { display: inline-block; font-size: 11px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--charcoal); background: var(--gold); padding: 15px 44px; text-decoration: none; transition: opacity 0.3s; }
+  .btn-gold:hover { opacity: 0.85; }
+
+  /* ─── FOOTER ─── */
+  footer { background: var(--charcoal); padding: 48px 80px 32px; border-top: 1px solid rgba(255,255,255,0.06); }
+  .footer-bottom { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .footer-bottom p { font-size: 11px; color: rgba(255,255,255,0.4); }
+  .footer-socials { display: flex; gap: 24px; flex-wrap: wrap; }
+  .footer-socials a { font-size: 11px; letter-spacing: 0.2em; color: rgba(255,255,255,0.5); text-decoration: none; transition: color 0.3s; }
+  .footer-socials a:hover { color: var(--gold); }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 1100px) {
+    nav { padding: 0 32px; }
+    .page-hero { padding: 160px 40px 60px; }
+    .section-head, .moments-intro { padding-left: 40px; padding-right: 40px; }
+    .album-grid { grid-template-columns: repeat(2, 1fr); padding: 0 40px 80px; }
+    .dyn-gallery { columns: 2; padding: 0 40px 80px; }
+    .portfolio-cta-strip { padding: 60px 40px; }
+    footer { padding: 40px 40px 28px; }
+  }
+  @media (max-width: 800px) { .nav-links { display: none; } }
+  @media (max-width: 680px) {
+    nav { padding: 0 20px; height: 68px; }
+    .nav-cta { padding: 9px 14px; font-size: 10px; letter-spacing: 0.15em; }
+    .page-hero { padding: 130px 24px 48px; }
+    .section-head, .moments-intro { padding-left: 20px; padding-right: 20px; }
+    .album-grid { grid-template-columns: 1fr; padding: 0 20px 60px; }
+    .dyn-gallery { columns: 1; padding: 0 20px 60px; }
+    .album-view-btn { opacity: 1; transform: none; }
+    .portfolio-cta-strip { padding: 56px 24px; }
+    .portfolio-cta-strip h2 { font-size: 34px; }
+    footer { padding: 36px 20px 24px; }
+    .footer-bottom { flex-direction: column; text-align: center; }
+  }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="/" class="nav-logo">BRIDAL<span>TECH</span></a>
+  <ul class="nav-links">
+    <li><a href="/#about">About</a></li>
+    <li><a href="/portfolio/" class="active" aria-current="page">Portfolio</a></li>
+    <li><a href="/#pricing">Pricing</a></li>
+    <li><a href="/#contact">Contact</a></li>
+  </ul>
+  <a href="/#contact" class="nav-cta">Book a Consultation</a>
+</nav>
+
+<main>
+<!-- PAGE HERO -->
+<header class="page-hero">
+  <div class="page-hero-inner">
+    <span class="page-hero-eyebrow">Bridaltech Photography · Love Stories</span>
+    <h1 class="page-hero-title">Every wedding<br>begins with a <em>story.</em><br>Here are ours.</h1>
+    <div class="page-hero-divider"></div>
+    <p class="page-hero-sub">Real Indian weddings across Durban and KwaZulu-Natal. Each album is a day Adhir was honoured to be part of. Open any album to step inside.</p>
+  </div>
+</header>
+
+<!-- ALBUMS (from /albums.js) -->
+<section aria-labelledby="albums-heading">
+  <div class="section-head">
+    <h2 id="albums-heading">Wedding <em>albums</em></h2>
+    <div class="count"><span id="album-count-num">0</span> <span id="album-count-word">albums</span></div>
+  </div>
+  <div class="album-grid" id="album-grid"></div>
+</section>
+
+<!-- MOMENTS (Cloudinary photos tagged "portfolio") -->
+<section class="moments" aria-labelledby="moments-heading">
+  <div class="section-head">
+    <h2 id="moments-heading">Moments from <em>our weddings</em></h2>
+  </div>
+  <p class="moments-intro">The mehndi the night before, the quiet minute before the mandap, the last dance. A few of the frames we keep coming back to.</p>
+  <div class="dyn-gallery" id="dyn-gallery"></div>
+</section>
+
+<!-- CTA STRIP -->
+<section class="portfolio-cta-strip">
+  <h2>Ready to begin your <em>love story?</em></h2>
+  <p>Tell Adhir about your day and unlock our packages. No obligation, just a conversation about what matters most to you.</p>
+  <a href="/#pricing" class="btn-gold">See Our Packages</a>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-bottom">
+    <p>© 2026 Bridaltech Photography · Durban, KwaZulu-Natal · <a href="tel:+27836573991" style="color:inherit;text-decoration:none;">083 657 3991</a> · <a href="mailto:adhir@bridaltech.co.za" style="color:inherit;text-decoration:none;">adhir@bridaltech.co.za</a></p>
+    <div class="footer-socials">
+      <a href="https://www.instagram.com/bridaltech_photos/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://wa.me/27836573991" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.wedmegood.com/profile/Bridaltech-460934" target="_blank" rel="noopener">WedMeGood Reviews</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+  /* ── NAV SHRINK ── */
+  const nav = document.querySelector('nav');
+  window.addEventListener('scroll', () => {
+    if (window.innerWidth > 680) nav.style.height = window.scrollY > 60 ? '64px' : '80px';
+  });
+
+  /* ── RENDER ALBUMS from albums.js ── */
+  const grid = document.getElementById('album-grid');
+  const list = (typeof albums !== 'undefined' && Array.isArray(albums)) ? albums : [];
+  document.getElementById('album-count-num').textContent = list.length;
+  document.getElementById('album-count-word').textContent = list.length === 1 ? 'album' : 'albums';
+
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
+
+  list.forEach((a) => {
+    const card = el('a', 'album-card');
+    card.href = a.link;
+    card.target = '_blank';
+    card.rel = 'noopener';
+
+    const img = document.createElement('img');
+    img.src = /^https?:\/\//.test(a.thumbnail) ? a.thumbnail : '/' + a.thumbnail;
+    img.alt = a.title + ' — ' + (a.category ? a.category + ' wedding' : 'wedding') +
+              (a.venue ? ' at ' + a.venue : '') + ', photographed by Bridaltech Photography, Durban';
+    img.loading = 'lazy';
+    card.appendChild(img);
+
+    if (a.year) card.appendChild(el('div', 'album-year', a.year));
+
+    const info = el('div', 'album-info');
+    if (a.category) info.appendChild(el('div', 'album-category', a.category));
+    info.appendChild(el('h3', 'album-title', a.title));
+    const meta = [a.venue, a.note].filter(Boolean).join('  ·  ');
+    info.appendChild(el('div', 'album-meta', meta));
+    const btn = el('div', 'album-view-btn', 'View Album');
+    btn.insertAdjacentHTML('beforeend', '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 19H5V5h7V3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>');
+    info.appendChild(btn);
+    card.appendChild(info);
+    grid.appendChild(card);
+  });
+
+  /* ── MOMENTS: photos tagged "portfolio" in Cloudinary ── */
+  const CLOUD = 'dsdysjman', TAG = 'portfolio';
+  const gallery = document.getElementById('dyn-gallery');
+  fetch('https://res.cloudinary.com/' + CLOUD + '/image/list/' + TAG + '.json')
+    .then((r) => r.json())
+    .then((data) => {
+      (data.resources || []).forEach((item) => {
+        const cell = el('div', 'g-cell');
+        const img = document.createElement('img');
+        img.src = 'https://res.cloudinary.com/' + CLOUD + '/image/upload/q_auto,f_auto,w_1200/' + item.public_id + '.' + item.format;
+        img.alt = 'Indian wedding moment photographed by Bridaltech Photography, Durban KZN';
+        img.loading = 'lazy';
+        cell.appendChild(img);
+        gallery.appendChild(cell);
+      });
+    })
+    .catch(() => { document.querySelector('.moments').style.display = 'none'; });
+}
+</script>
+</body>
+</html>
