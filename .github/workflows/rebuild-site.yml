@@ -1,0 +1,28 @@
+# Rebuilds bridaltech.co.za once a day so photos newly tagged in
+# Cloudinary appear without a code change. Can also be run by hand
+# from the Actions tab ("Run workflow").
+#
+# Needs a Netlify build hook saved as the repository secret
+# NETLIFY_BUILD_HOOK. Until it exists, this does nothing.
+name: Rebuild site
+
+on:
+  schedule:
+    - cron: "0 4 * * *"   # 06:00 in Durban
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ask Netlify to rebuild
+        env:
+          HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "No NETLIFY_BUILD_HOOK secret yet, so nothing to do."
+            exit 0
+          fi
+          curl -fsS -X POST -d '{}' "$HOOK"

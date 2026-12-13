@@ -1,2 +1,5 @@
 .DS_Store
 Thumbs.db
+# Made by _build/build.mjs at publish time
+/portfolio/
+/portfolio-sitemap.xml

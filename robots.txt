@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://bridaltech.co.za/sitemap.xml
+Sitemap: https://bridaltech.co.za/portfolio-sitemap.xml
