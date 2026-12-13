@@ -1,0 +1,17 @@
+# Netlify reads this when the site is linked to this GitHub repo.
+# Every publish runs the portfolio build, which pulls the photos tagged
+# in Cloudinary into plain HTML pages. A failed build never goes live:
+# the previous version of the site stays up.
+[build]
+  command = "node _build/build.mjs"
+  publish = "."
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Build files aren't pages.
+[[redirects]]
+  from = "/_build/*"
+  to = "/404.html"
+  status = 404
+  force = true

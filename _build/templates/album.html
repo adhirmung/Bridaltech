@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Indian Wedding Portfolio | Bridaltech Photography Durban</title>
-<meta name="description" content="Real Indian wedding albums by Bridaltech Photography — Hindu, Tamil, Gujarati and Muslim weddings across Durban and KwaZulu-Natal, photographed by Adhir Mungroo.">
-<link rel="canonical" href="https://www.bridaltech.co.za/portfolio/">
+<title>{{TITLE}} | Bridaltech Photography Durban</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<link rel="canonical" href="{{URL}}">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bridaltech Photography">
-<meta property="og:title" content="Indian Wedding Portfolio | Bridaltech Photography">
-<meta property="og:description" content="Every wedding begins with a story. Here are ours.">
-<meta property="og:url" content="https://www.bridaltech.co.za/portfolio/">
-<meta property="og:image" content="https://www.bridaltech.co.za/DSC_9895.jpg">
+<meta property="og:title" content="{{TITLE}} | Bridaltech Photography">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta property="og:url" content="{{URL}}">
+<meta property="og:image" content="{{OG_IMAGE}}">
 <meta property="og:locale" content="en_ZA">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -28,7 +28,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
-<script src="/albums.js"></script>
 <style>
   :root {
     --cream: #f5f0eb;
@@ -62,7 +61,7 @@
   /* ─── PAGE HERO ─── */
   .page-hero { padding: 180px 80px 80px; position: relative; overflow: hidden; }
   .page-hero::before {
-    content: 'Portfolio';
+    content: 'Album';
     position: absolute; top: 80px; right: -20px;
     font-family: 'Cormorant Garamond', serif;
     font-size: clamp(120px, 18vw, 220px); font-weight: 300;
@@ -168,7 +167,20 @@
     .footer-bottom { flex-direction: column; text-align: center; }
   }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
+
+  /* ─── ALBUM PAGE ─── */
+  .breadcrumb { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 20px; display: block; }
+  .breadcrumb a { color: var(--gold); text-decoration: none; }
+  .breadcrumb a:hover { text-decoration: underline; }
+  .album-cover { padding: 0 80px 60px; }
+  .album-cover img { width: 100%; height: auto; max-height: 85vh; object-fit: cover; display: block; }
+  .album-actions { padding: 0 80px 90px; }
+  .btn-outline { display: inline-block; font-size: 11px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); border: 1px solid var(--gold); padding: 15px 36px; text-decoration: none; transition: all 0.3s; }
+  .btn-outline:hover { background: var(--gold); color: var(--charcoal); }
+  @media (max-width: 1100px) { .album-cover, .album-actions { padding-left: 40px; padding-right: 40px; } }
+  @media (max-width: 680px) { .album-cover, .album-actions { padding-left: 20px; padding-right: 20px; } }
 </style>
+{{JSON_LD}}
 </head>
 <body>
 
@@ -177,7 +189,7 @@
   <a href="/" class="nav-logo">BRIDAL<span>TECH</span></a>
   <ul class="nav-links">
     <li><a href="/#about">About</a></li>
-    <li><a href="/portfolio/" class="active" aria-current="page">Portfolio</a></li>
+    <li><a href="/portfolio/" class="active">Portfolio</a></li>
     <li><a href="/#pricing">Pricing</a></li>
     <li><a href="/#contact">Contact</a></li>
   </ul>
@@ -185,35 +197,36 @@
 </nav>
 
 <main>
-<!-- PAGE HERO -->
 <header class="page-hero">
   <div class="page-hero-inner">
-    <span class="page-hero-eyebrow">Bridaltech Photography · Love Stories</span>
-    <h1 class="page-hero-title">Every wedding<br>begins with a <em>story.</em><br>Here are ours.</h1>
+    <span class="breadcrumb"><a href="/portfolio/">Portfolio</a> · {{CATEGORY_LABEL}}</span>
+    <h1 class="page-hero-title">{{TITLE}}</h1>
     <div class="page-hero-divider"></div>
-    <p class="page-hero-sub">Real Indian weddings across Durban and KwaZulu-Natal. Each album is a day Adhir was honoured to be part of. Open any album to step inside.</p>
+    <p class="page-hero-sub">{{SUBTITLE}}</p>
   </div>
 </header>
 
-<!-- ALBUMS (from /albums.js) -->
-<section aria-labelledby="albums-heading">
-  <div class="section-head">
-    <h2 id="albums-heading">Wedding <em>albums</em></h2>
-    <div class="count"><span id="album-count-num">0</span> <span id="album-count-word">albums</span></div>
-  </div>
-  <div class="album-grid" id="album-grid"></div>
-</section>
+<div class="album-cover">
+{{COVER}}
+</div>
 
-<!-- MOMENTS (Cloudinary photos tagged "portfolio") -->
-<section class="moments" aria-labelledby="moments-heading">
+<!--PHOTOS_BEGIN-->
+<section class="moments" aria-labelledby="photos-heading">
   <div class="section-head">
-    <h2 id="moments-heading">Moments from <em>our weddings</em></h2>
+    <h2 id="photos-heading">From the <em>day</em></h2>
   </div>
-  <p class="moments-intro">The mehndi the night before, the quiet minute before the mandap, the last dance. A few of the frames we keep coming back to.</p>
-  <div class="dyn-gallery" id="dyn-gallery"></div>
+  <div class="dyn-gallery">
+{{PHOTOS}}
+  </div>
 </section>
+<!--PHOTOS_END-->
 
-<!-- CTA STRIP -->
+<!--GALLERY_LINK_BEGIN-->
+<div class="album-actions">
+  <a href="{{GALLERY_LINK}}" class="btn-outline" target="_blank" rel="noopener">See the full gallery</a>
+</div>
+<!--GALLERY_LINK_END-->
+
 <section class="portfolio-cta-strip">
   <h2>Ready to begin your <em>love story?</em></h2>
   <p>Tell Adhir about your day and unlock our packages. No obligation, just a conversation about what matters most to you.</p>
@@ -241,58 +254,6 @@
     if (window.innerWidth > 680) nav.style.height = window.scrollY > 60 ? '64px' : '80px';
   });
 
-  /* ── RENDER ALBUMS from albums.js ── */
-  const grid = document.getElementById('album-grid');
-  const list = (typeof albums !== 'undefined' && Array.isArray(albums)) ? albums : [];
-  document.getElementById('album-count-num').textContent = list.length;
-  document.getElementById('album-count-word').textContent = list.length === 1 ? 'album' : 'albums';
-
-  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
-
-  list.forEach((a) => {
-    const card = el('a', 'album-card');
-    card.href = a.link;
-    card.target = '_blank';
-    card.rel = 'noopener';
-
-    const img = document.createElement('img');
-    img.src = /^https?:\/\//.test(a.thumbnail) ? a.thumbnail : '/' + a.thumbnail;
-    img.alt = a.title + ' — ' + (a.category ? a.category + ' wedding' : 'wedding') +
-              (a.venue ? ' at ' + a.venue : '') + ', photographed by Bridaltech Photography, Durban';
-    img.loading = 'lazy';
-    card.appendChild(img);
-
-    if (a.year) card.appendChild(el('div', 'album-year', a.year));
-
-    const info = el('div', 'album-info');
-    if (a.category) info.appendChild(el('div', 'album-category', a.category));
-    info.appendChild(el('h3', 'album-title', a.title));
-    const meta = [a.venue, a.note].filter(Boolean).join('  ·  ');
-    info.appendChild(el('div', 'album-meta', meta));
-    const btn = el('div', 'album-view-btn', 'View Album');
-    btn.insertAdjacentHTML('beforeend', '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 19H5V5h7V3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>');
-    info.appendChild(btn);
-    card.appendChild(info);
-    grid.appendChild(card);
-  });
-
-  /* ── MOMENTS: photos tagged "portfolio" in Cloudinary ── */
-  const CLOUD = 'dsdysjman', TAG = 'portfolio';
-  const gallery = document.getElementById('dyn-gallery');
-  fetch('https://res.cloudinary.com/' + CLOUD + '/image/list/' + TAG + '.json')
-    .then((r) => r.json())
-    .then((data) => {
-      (data.resources || []).forEach((item) => {
-        const cell = el('div', 'g-cell');
-        const img = document.createElement('img');
-        img.src = 'https://res.cloudinary.com/' + CLOUD + '/image/upload/q_auto,f_auto,w_1200/' + item.public_id + '.' + item.format;
-        img.alt = 'Indian wedding moment photographed by Bridaltech Photography, Durban KZN';
-        img.loading = 'lazy';
-        cell.appendChild(img);
-        gallery.appendChild(cell);
-      });
-    })
-    .catch(() => { document.querySelector('.moments').style.display = 'none'; });
 }
 </script>
 </body>
